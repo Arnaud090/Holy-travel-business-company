@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Dashboard</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <script src="https://cdn.jsdelivr.net/npm/qrcodejs/qrcode.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+
+  <script type="module" src="script.js"></script>
+</head>
+<body>
+
+<div class="particles"></div>
+
+<div class="admin-container glass">
+
+  <h1>Admin Dashboard</h1>
+
+  <div class="stats">
+    <div class="card">
+      <h2>Total Registrations</h2>
+      <p id="totalUsers">0</p>
+    </div>
+  </div>
+
+  
+  <input
+    type="text"
+    id="search"
+    placeholder="Search users..."
+  >
+
+  <div id="usersList"></div>
+
+</div>
+
+</body>
+</html>

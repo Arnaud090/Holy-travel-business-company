@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Register</title>
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+
+  <script src="https://cdn.jsdelivr.net/npm/qrcodejs/qrcode.min.js"></script>
+
+  <script type="module" src="script.js"></script>
+</head>
+<body>
+
+<div class="particles"></div>
+
+<div class="container glass">
+
+  <div class="logo"><i class="fas fa-plane"></i></div>
+
+  <h1>Registration Form</h1>
+
+  <form id="registrationForm">
+
+    <div class="input-group">
+      <input type="text" id="name" required>
+      <label>Full Name</label>
+    </div>
+
+    <div class="input-group">
+      <input type="tel" id="phone" required>
+      <label>Phone Number</label>
+    </div>
+
+    <div class="input-group">
+      <select id="carOption">
+        <option value="No Car">No Car</option>
+        <option value="Own Car">Own Car</option>
+      </select>
+    </div>
+
+    <div class="input-group" id="plateContainer" style="display:none;">
+      <input type="text" id="plate">
+      <label>Plate Number</label>
+    </div>
+
+    <button type="submit" class="submit-btn">
+      Register
+    </button>
+
+  </form>
+
+  <div id="successMessage">
+    Registration Successful <i class="fas fa-check"></i>
+  </div>
+
+</div>
+
+</body>
+</html>

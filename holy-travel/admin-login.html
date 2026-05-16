@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Login</title>
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container glass">
+
+  <div class="logo"><i class="fas fa-lock"></i></div>
+
+  <h1>Admin Login</h1>
+
+  <input
+    type="password"
+    id="adminPassword"
+    placeholder="Enter Password"
+    class="admin-input"
+  >
+
+  <button onclick="loginAdmin()" class="submit-btn">
+    Login
+  </button>
+
+</div>
+
+<script>
+
+function loginAdmin(){
+
+  const password = document.getElementById("adminPassword").value;
+
+  if(password === "holy123"){
+
+    localStorage.setItem("adminLoggedIn", "true");
+
+    window.location.href = "admin.html";
+
+  }else{
+
+    alert("Wrong Password");
+
+  }
+
+}
+
+</script>
+
+</body>
+</html>
